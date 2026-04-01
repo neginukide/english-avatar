@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <ellipse cx="100" cy="85" rx="72" ry="75" fill="#2D1B69"/>
+  <ellipse cx="100" cy="100" rx="58" ry="62" fill="#FFE0BD"/>
+  <path d="M42 75 Q50 30 100 25 Q150 30 158 75 Q155 55 140 45 Q125 38 110 42 Q100 35 85 42 Q70 38 55 50 Q45 60 42 75Z" fill="#2D1B69"/>
+  <path d="M55 70 Q60 50 75 48 Q70 60 65 72Z" fill="#3D2B79" opacity="0.7"/>
+  <path d="M85 45 Q95 38 105 45 Q100 50 90 52Z" fill="#3D2B79" opacity="0.7"/>
+  <path d="M130 50 Q140 48 145 65 Q138 58 130 55Z" fill="#3D2B79" opacity="0.7"/>
+  <!-- Eyes - happy squint -->
+  <path d="M65 100 Q75 93 85 100" stroke="#2D1B69" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M115 100 Q125 93 135 100" stroke="#2D1B69" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Eyebrows raised -->
+  <path d="M63 83 Q75 78 87 83" stroke="#2D1B69" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M113 83 Q125 78 137 83" stroke="#2D1B69" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M98 112 Q100 116 102 112" stroke="#E8C4A0" stroke-width="1.5" fill="none"/>
+  <!-- Mouth - big grin -->
+  <path class="mouth" d="M80 122 Q100 145 120 122" stroke="#E8707E" stroke-width="2.5" fill="#F8A0A8" stroke-linecap="round"/>
+  <!-- Blush stronger -->
+  <ellipse cx="65" cy="115" rx="10" ry="6" fill="#FFB5B5" opacity="0.5"/>
+  <ellipse cx="135" cy="115" rx="10" ry="6" fill="#FFB5B5" opacity="0.5"/>
+  <!-- Sparkles -->
+  <text x="40" y="75" font-size="14" fill="#FFD700">*</text>
+  <text x="155" y="70" font-size="12" fill="#FFD700">*</text>
+  <path d="M60 155 Q100 170 140 155 Q135 165 100 175 Q65 165 60 155Z" fill="#4A90D9"/>
+</svg>

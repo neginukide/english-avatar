@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <ellipse cx="100" cy="85" rx="72" ry="75" fill="#2D1B69"/>
+  <ellipse cx="100" cy="100" rx="58" ry="62" fill="#FFE0BD"/>
+  <path d="M42 75 Q50 30 100 25 Q150 30 158 75 Q155 55 140 45 Q125 38 110 42 Q100 35 85 42 Q70 38 55 50 Q45 60 42 75Z" fill="#2D1B69"/>
+  <path d="M55 70 Q60 50 75 48 Q70 60 65 72Z" fill="#3D2B79" opacity="0.7"/>
+  <path d="M85 45 Q95 38 105 45 Q100 50 90 52Z" fill="#3D2B79" opacity="0.7"/>
+  <path d="M130 50 Q140 48 145 65 Q138 58 130 55Z" fill="#3D2B79" opacity="0.7"/>
+  <!-- Eyes - wide open surprised -->
+  <ellipse cx="75" cy="98" rx="12" ry="13" fill="white"/>
+  <ellipse cx="125" cy="98" rx="12" ry="13" fill="white"/>
+  <ellipse cx="77" cy="99" rx="7" ry="8" fill="#2D1B69"/>
+  <ellipse cx="127" cy="99" rx="7" ry="8" fill="#2D1B69"/>
+  <circle cx="79" cy="96" r="3" fill="white"/>
+  <circle cx="129" cy="96" r="3" fill="white"/>
+  <!-- Small extra sparkle in eyes -->
+  <circle cx="74" cy="102" r="1.5" fill="white" opacity="0.7"/>
+  <circle cx="124" cy="102" r="1.5" fill="white" opacity="0.7"/>
+  <!-- Eyebrows - raised high -->
+  <path d="M63 80 Q75 74 87 80" stroke="#2D1B69" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M113 80 Q125 74 137 80" stroke="#2D1B69" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M98 112 Q100 116 102 112" stroke="#E8C4A0" stroke-width="1.5" fill="none"/>
+  <!-- Mouth - open surprise -->
+  <ellipse class="mouth" cx="100" cy="128" rx="8" ry="10" fill="#E8707E" stroke="#D8606E" stroke-width="1"/>
+  <ellipse cx="65" cy="116" rx="8" ry="5" fill="#FFB5B5" opacity="0.5"/>
+  <ellipse cx="135" cy="116" rx="8" ry="5" fill="#FFB5B5" opacity="0.5"/>
+  <!-- Sparkle effects -->
+  <text x="35" y="65" font-size="16" fill="#FFD700">!</text>
+  <text x="160" y="60" font-size="16" fill="#FFD700">!</text>
+  <path d="M60 155 Q100 170 140 155 Q135 165 100 175 Q65 165 60 155Z" fill="#4A90D9"/>
+</svg>
