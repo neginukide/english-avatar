@@ -1,28 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <ellipse cx="100" cy="85" rx="72" ry="75" fill="#2D1B69"/>
-  <ellipse cx="100" cy="100" rx="58" ry="62" fill="#FFE0BD"/>
-  <path d="M42 75 Q50 30 100 25 Q150 30 158 75 Q155 55 140 45 Q125 38 110 42 Q100 35 85 42 Q70 38 55 50 Q45 60 42 75Z" fill="#2D1B69"/>
-  <path d="M55 70 Q60 50 75 48 Q70 60 65 72Z" fill="#3D2B79" opacity="0.7"/>
-  <path d="M85 45 Q95 38 105 45 Q100 50 90 52Z" fill="#3D2B79" opacity="0.7"/>
-  <path d="M130 50 Q140 48 145 65 Q138 58 130 55Z" fill="#3D2B79" opacity="0.7"/>
-  <!-- Eyes - looking up -->
-  <ellipse cx="75" cy="98" rx="10" ry="11" fill="white"/>
-  <ellipse cx="125" cy="98" rx="10" ry="11" fill="white"/>
-  <ellipse cx="78" cy="95" rx="6" ry="7" fill="#2D1B69"/>
-  <ellipse cx="128" cy="95" rx="6" ry="7" fill="#2D1B69"/>
-  <circle cx="80" cy="93" r="2.5" fill="white"/>
-  <circle cx="130" cy="93" r="2.5" fill="white"/>
-  <!-- Eyebrows - one raised -->
-  <path d="M63 84 Q75 82 87 86" stroke="#2D1B69" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  <path d="M113 82 Q125 78 137 84" stroke="#2D1B69" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  <path d="M98 112 Q100 116 102 112" stroke="#E8C4A0" stroke-width="1.5" fill="none"/>
-  <!-- Mouth - small thoughtful -->
-  <path class="mouth" d="M92 126 Q100 130 108 126" stroke="#E8707E" stroke-width="2" fill="none" stroke-linecap="round"/>
-  <ellipse cx="65" cy="118" rx="8" ry="5" fill="#FFB5B5" opacity="0.4"/>
-  <ellipse cx="135" cy="118" rx="8" ry="5" fill="#FFB5B5" opacity="0.4"/>
-  <!-- Thinking dots -->
-  <circle cx="155" cy="60" r="4" fill="#B8A9E8" opacity="0.6"/>
-  <circle cx="162" cy="48" r="3" fill="#B8A9E8" opacity="0.4"/>
-  <circle cx="166" cy="38" r="2" fill="#B8A9E8" opacity="0.3"/>
-  <path d="M60 155 Q100 170 140 155 Q135 165 100 175 Q65 165 60 155Z" fill="#4A90D9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="skinGrad" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#F5DEB3"/>
+      <stop offset="100%" stop-color="#E8C9A0"/>
+    </radialGradient>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#2a2a3e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Neck -->
+  <rect x="220" y="340" width="72" height="60" rx="10" fill="#F0D5B8"/>
+
+  <!-- Turtleneck / Shoulders -->
+  <path d="M160 380 Q180 360 220 355 L220 400 L292 400 L292 355 Q332 360 352 380 Q380 400 400 440 L400 512 L112 512 L112 440 Q132 400 160 380Z" fill="#2a2a3e"/>
+  <path d="M215 355 Q256 340 297 355 Q297 375 256 365 Q215 375 215 355Z" fill="#353550"/>
+  <path d="M230 358 Q256 350 282 358" stroke="#1a1a2e" stroke-width="1" fill="none" opacity="0.3"/>
+  <path d="M225 365 Q256 355 287 365" stroke="#1a1a2e" stroke-width="1" fill="none" opacity="0.3"/>
+
+  <!-- Chin shadow -->
+  <ellipse cx="256" cy="345" rx="60" ry="12" fill="#D4B896" opacity="0.5"/>
+
+  <!-- Hand near chin - right hand -->
+  <path d="M310 310 Q320 295 315 280 Q312 275 308 280 Q305 290 302 300 Q298 310 300 315Z" fill="#F0D5B8"/>
+  <path d="M300 315 Q295 320 298 325 L310 320 Q315 315 310 310Z" fill="#F0D5B8"/>
+  <!-- Arm extending from shoulder -->
+  <path d="M340 400 Q335 370 320 340 Q315 325 310 320" stroke="#2a2a3e" stroke-width="28" fill="none" stroke-linecap="round"/>
+  <!-- Sleeve cuff -->
+  <path d="M300 318 Q305 325 312 322" stroke="#353550" stroke-width="2" fill="none"/>
+
+  <!-- Face - slightly tilted up -->
+  <path d="M175 215 Q175 125 256 105 Q337 125 337 215 Q337 285 310 315 Q290 340 256 345 Q222 340 202 315 Q175 285 175 215Z" fill="url(#skinGrad)"/>
+
+  <!-- Ears -->
+  <ellipse cx="175" cy="225" rx="15" ry="22" fill="#F0D5B8"/>
+  <ellipse cx="175" cy="225" rx="8" ry="14" fill="#E8C4A0"/>
+  <ellipse cx="337" cy="225" rx="15" ry="22" fill="#F0D5B8"/>
+  <ellipse cx="337" cy="225" rx="8" ry="14" fill="#E8C4A0"/>
+
+  <!-- Hair back -->
+  <path d="M165 195 Q165 85 256 60 Q347 85 347 195 Q347 165 340 145 Q345 95 256 70 Q167 95 172 145 Q165 165 165 195Z" fill="url(#hairGrad)"/>
+
+  <!-- Hair top -->
+  <path d="M170 175 Q170 75 256 50 Q342 75 342 175 Q340 135 320 105 Q290 75 256 65 Q222 75 192 105 Q172 135 170 175Z" fill="#1a1a2e"/>
+
+  <!-- Hair front strands -->
+  <path d="M175 185 Q178 115 210 90 Q190 125 185 165 Q183 180 175 185Z" fill="#1a1a2e"/>
+  <path d="M185 170 Q195 105 240 80 Q220 105 210 140 Q200 165 185 170Z" fill="#1a1a2e"/>
+  <path d="M200 155 Q215 95 265 73 Q245 95 235 125 Q220 150 200 155Z" fill="#1a1a2e"/>
+  <path d="M220 135 Q240 85 290 67 Q270 90 260 115 Q245 135 220 135Z" fill="#1a1a2e"/>
+  <path d="M250 120 Q270 77 320 70 Q300 90 285 110 Q265 125 250 120Z" fill="#1a1a2e"/>
+  <path d="M280 125 Q300 80 340 77 Q325 95 310 120 Q295 135 280 125Z" fill="#1a1a2e"/>
+  <path d="M170 185 Q168 215 172 235 Q165 225 165 195 Q165 180 170 185Z" fill="#1a1a2e"/>
+  <path d="M342 185 Q344 215 340 235 Q347 225 347 195 Q347 180 342 185Z" fill="#1a1a2e"/>
+  <path d="M230 90 Q250 75 270 80 Q260 85 240 95Z" fill="#2d2d4e" opacity="0.5"/>
+
+  <!-- Eyebrows - one raised, contemplative -->
+  <path d="M195 183 Q215 176 237 182" stroke="#1a1a2e" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M275 179 Q297 171 317 179" stroke="#1a1a2e" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Eyes - looking slightly up -->
+  <ellipse cx="218" cy="210" rx="22" ry="16" fill="white"/>
+  <ellipse cx="294" cy="210" rx="22" ry="16" fill="white"/>
+  <path d="M196 205 Q218 195 240 205" stroke="#1a1a2e" stroke-width="3" fill="none"/>
+  <path d="M272 205 Q294 195 316 205" stroke="#1a1a2e" stroke-width="3" fill="none"/>
+  <!-- Irises looking up -->
+  <ellipse cx="220" cy="208" rx="12" ry="13" fill="#2d2d2d"/>
+  <ellipse cx="296" cy="208" rx="12" ry="13" fill="#2d2d2d"/>
+  <circle cx="222" cy="205" r="5" fill="#111"/>
+  <circle cx="298" cy="205" r="5" fill="#111"/>
+  <circle cx="226" cy="202" r="4" fill="white" opacity="0.9"/>
+  <circle cx="302" cy="202" r="4" fill="white" opacity="0.9"/>
+  <circle cx="216" cy="210" r="2" fill="white" opacity="0.5"/>
+  <circle cx="292" cy="210" r="2" fill="white" opacity="0.5"/>
+  <path d="M198 215 Q218 223 238 215" stroke="#D4B896" stroke-width="1.5" fill="none"/>
+  <path d="M274 215 Q294 223 314 215" stroke="#D4B896" stroke-width="1.5" fill="none"/>
+
+  <!-- Nose -->
+  <path d="M252 245 Q256 257 260 245" stroke="#D4B896" stroke-width="2" fill="none"/>
+  <path d="M248 253 Q256 260 264 253" stroke="#D4B896" stroke-width="1.5" fill="none" opacity="0.5"/>
+
+  <!-- Mouth - slight thoughtful line -->
+  <g id="mouth">
+    <path d="M238 285 Q256 290 274 285" stroke="#C47070" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Jaw shadows -->
+  <path d="M185 275 Q190 305 210 325" stroke="#D4B896" stroke-width="1" fill="none" opacity="0.3"/>
+  <path d="M327 275 Q322 305 302 325" stroke="#D4B896" stroke-width="1" fill="none" opacity="0.3"/>
 </svg>

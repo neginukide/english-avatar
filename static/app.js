@@ -1,5 +1,5 @@
 /* ============================================================
-   Kai-sensei English Conversation PWA - App Logic
+   Hokuto-sensei English Conversation PWA - App Logic
    ============================================================ */
 
 (function () {
@@ -39,31 +39,62 @@
     if (SpeechRecognition) {
         recognition = new SpeechRecognition();
         recognition.lang = 'en-US';
-        recognition.interimResults = false;
-        recognition.maxAlternatives = 1;
-        recognition.continuous = false;
+        recognition.interimResults = true;
+        recognition.maxAlternatives = 3;
+        recognition.continuous = true;
+
+        let finalTranscript = '';
+        let silenceTimer = null;
 
         recognition.onresult = function (event) {
-            const transcript = event.results[0][0].transcript;
-            stopRecording();
-            handleUserMessage(transcript);
+            let interim = '';
+            finalTranscript = '';
+            for (let i = 0; i < event.results.length; i++) {
+                if (event.results[i].isFinal) {
+                    finalTranscript += event.results[i][0].transcript;
+                } else {
+                    interim += event.results[i][0].transcript;
+                }
+            }
+            // リアルタイムで表示
+            if (interim) {
+                setStatus('Hearing: ' + interim);
+            }
+            if (finalTranscript) {
+                setStatus('Got: ' + finalTranscript);
+            }
+            // 発話が止まったら2秒後に送信
+            clearTimeout(silenceTimer);
+            silenceTimer = setTimeout(function () {
+                if (finalTranscript.trim()) {
+                    stopRecording();
+                    handleUserMessage(finalTranscript.trim());
+                    finalTranscript = '';
+                }
+            }, 2000);
         };
 
         recognition.onerror = function (event) {
             console.log('Speech error:', event.error);
-            stopRecording();
             if (event.error === 'no-speech') {
                 setStatus('No speech detected. Try again!');
+                // 自動リスタート
+                if (state.isRecording) {
+                    try { recognition.start(); } catch(e) {}
+                    return;
+                }
             } else if (event.error === 'not-allowed') {
-                setStatus('Microphone access denied. Please allow it.');
+                setStatus('Microphone access denied. Please allow it in browser settings.');
             } else {
                 setStatus('Could not hear you. Try again!');
             }
+            stopRecording();
         };
 
         recognition.onend = function () {
+            // continuous=trueでも終了する場合がある→自動リスタート
             if (state.isRecording) {
-                stopRecording();
+                try { recognition.start(); } catch(e) {}
             }
         };
     }
@@ -92,7 +123,7 @@
     updateUI();
 
     // 初回の挨拶（ユーザーが画面タップしたら音声再生 — iOS制約対応）
-    const greeting = "Hi! I'm Kai-sensei. Let's practice English together! Tap the mic and say something.";
+    const greeting = "Hi! I'm Hokuto-sensei. Let's practice English together! Tap the mic and say something.";
     addKaiMessage(greeting, 'neutral');
 
     // iOS Safari ではユーザージェスチャなしにTTS再生不可。初回タップで挨拶を再生
@@ -197,7 +228,7 @@
 
         // Show thinking
         setAvatar('thinking');
-        setStatus('Kai is thinking...');
+        setStatus('Hokuto is thinking...');
 
         try {
             const response = await fetch('/api/v1/chat', {
